@@ -1,0 +1,5 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "TNScizim1-rescue")(type "KiCad")(uri "${KIPRJMOD}/TNScizim1-rescue.kicad_sym")(options "")(descr ""))
+  (lib (name "kutuphane")(type "KiCad")(uri "${KIPRJMOD}/kutuphane.kicad_sym")(options "")(descr ""))
+)
